@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="dashboard">
+  <div class="left-panel">
+    <h2>Student Info</h2>
+    <form id="profileForm">
+      <label>
+        Name:
+        <input type="text" id="nameInput" placeholder="Enter name">
+      </label>
+      <label>
+        Age:
+        <input type="number" id="ageInput" placeholder="Enter age">
+      </label>
+      <p>Gender:</p>
+      <label><input type="radio" name="gender" value="Male"> Male</label>
+      <label><input type="radio" name="gender" value="Female"> Female</label>
+      <label>
+        <input type="checkbox" id="agreeCheck">
+        I agree to terms
+      </label>
+      <p id="agreeText" class="hidden">Thank you for agreeing</p>
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+  <div class="right-panel">
+    <h2>Profile Preview</h2>
+    <div class="profile-card">
+      <h3 id="previewName">Student Name</h3>
+      <p id="previewAge">Age: -</p>
+      <p id="previewGender">Gender: -</p>
+    </div>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

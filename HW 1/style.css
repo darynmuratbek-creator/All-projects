@@ -1,0 +1,93 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #3c3ebe, #ff758c, #ff8c94, #ffc3a0);
+  background-size: 400% 400%;
+}
+.box{
+    background-color: white;
+    width:400px;
+    height: 500px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 25px;
+}
+.par{
+    font-size: 15px;
+    color: gray;
+    border-bottom: gray 2px solid;
+    width: 300px;
+    margin-left: 50px;
+    position: absolute;
+    margin-top:60px;
+}
+.nam{
+    font-size: 15px;
+    color: gray;
+    width: 140px;
+    position: absolute;
+    margin-top: 35px;
+}
+.tar{
+    font-size: 15px;
+    color: gray;
+    border-bottom: gray 2px solid;
+    width: 300px;
+    margin-left: 50px;
+    position: absolute;
+    margin-top:115px;
+}
+.ema{
+    font-size: 15px;
+    color: gray;
+    width: 140px;
+    position: absolute;
+    margin-top: 90px;
+}
+.pat{
+    font-size: 15px;
+    color: gray;
+    border-bottom: gray 2px solid;
+    width: 300px;
+    margin-left: 52px;
+    position: absolute;
+    margin-top:170px;
+}
+.pas{
+    font-size: 15px;
+    color: gray;
+    width: 140px;
+    position: absolute;
+    margin-top: 145px;
+}
+.cof{
+    font-size: 15px;
+    color: gray;
+    border-bottom: gray 2px solid;
+    width: 300px;
+    margin-left: 52px;
+    position: absolute;
+    margin-top:230px;
+}
+.con{
+    font-size: 15px;
+    color: gray;
+    width: 140px;
+    position: absolute;
+    margin-top: 205px;
+    margin-left: 40px;
+}
+button{
+    border-radius: 15px;
+    width: 300px;
+    height: 40px;
+    margin-top: 260px;
+    font-size: large;
+}
+.acc{
+    font-size: 15px;
+    margin-top: 35px;
+}

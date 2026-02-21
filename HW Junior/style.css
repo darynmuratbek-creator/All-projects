@@ -1,0 +1,292 @@
+body{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+.logo{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: url(bg-header-desktop.png);
+}
+img{
+    margin-top: 40px;
+    width: 90px;
+}
+.abc{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: rgb(80, 80, 80);
+    font-size: 40px;
+}
+.abd{
+    text-align: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    width: 500px;
+    color: rgb(171, 171, 171);
+    font-size: 14px;
+}
+.btn{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+.but1{
+    height: 45px;
+    width: 200px;
+    border-radius: 75px;
+    background-color: rgb(78, 172, 141);
+    border: none;
+    font-size: 15px;
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}    
+.but2{
+    height: 45px;
+    width: 200px;
+    border-radius: 75px;
+    background-color: rgb(132, 93, 249);
+    border: none;
+    font-size: 15px;
+    color: white;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.but1:hover{
+    background-color: brown;
+}
+.but1:active{
+    background-color: cadetblue;
+}
+.but2:hover{
+    background-color: brown;
+}
+.but2:active{
+    background-color: blueviolet;
+}
+.des{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.des h2{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: rgb(80, 80, 80);
+    font-size: 30px;
+}
+.des p{
+    text-align: center;
+    width: 520px;
+    color: rgb(171, 171, 171);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 14px;
+}
+.comp{
+    display: flex;
+    justify-content:start;
+    gap: 150px;
+    margin-top: 50px;
+}
+.comp img{
+    width: 650px;
+}
+.tex h3{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: rgb(80, 80, 80);
+    font-size: 18px;
+}
+.tex p{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: rgb(171, 171, 171);
+    font-size: 13px;
+}
+.p1{
+    width: 350px;
+    position: absolute;
+    margin-top: 50px;
+}
+.p2{
+    width: 270px;
+    position: absolute;
+    margin-top: 150px;
+}
+.p3{
+    width: 280px;
+    position: absolute;
+    margin-top: 250px;
+}
+.tex{
+    display: flex;
+    flex-direction: column;
+    margin-top: 70px;
+}
+.h3{
+    position: absolute;
+    margin-top: 120px;
+}
+.h4{
+    position: absolute;
+    margin-top: 220px;
+}
+.acc{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+}
+.acc h2{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: rgb(80, 80, 80);
+    font-size: 30px;
+}
+.acc p{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    width: 550px;
+    text-align: center;
+    font-size: 14px;
+    color: rgb(171, 171, 171);
+}
+.acc img{
+    width: 700px;
+    margin-top: 70px;
+}
+.box{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.box h2{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: rgb(80, 80, 80);
+    font-size: 30px;
+}
+.box p{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+    font-size: 14px;
+    color: rgb(171, 171, 171);
+}
+.cub1{
+    width: 30px;
+    margin-left: 130px;
+}
+.inf1{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+    width: 300px;
+    color: rgb(80, 80, 80);
+}
+.fin1{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+    width: 300px;
+    color: rgb(171, 171, 171);
+    font-size: 13px;
+}
+.container{
+    margin-top: 40px;
+}
+.icons{
+    display: flex;
+    justify-content: space-around;
+}
+.imgs{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-top: 100px;
+}
+.imgs img{
+    width: 120px;
+    height: 40px;
+}
+.info{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+}
+.info h2{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: rgb(80, 80, 80);
+    font-size: 30px;
+}
+.info p{    
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    width: 550px;
+    text-align: center;
+    font-size: 14px;
+    color: rgb(171, 171, 171);
+}
+.btn2{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+    padding-bottom: 100px;
+}
+.bru{
+    margin-top: 100px;
+    gap: 100px;
+    background-color: rgb(241, 240, 240);
+    height: 150px;
+}
+.bru img{
+    width: 50px;
+    margin-left: 200px;
+}
+.ite1{
+    display: flex;
+    gap: 60px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color:rgb(171, 171, 171);
+    font-size: 14px;
+    margin-left: 100px;
+    margin-top: 30px;
+    
+}
+.ite2{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: rgb(171, 171, 171);
+    font-size: 14px;
+    display: flex;
+}
+.pri{
+    margin-left: 35px;
+}
+
+.ite2 img{
+    width: 50px;
+}
+.roma{
+    display: flex;
+    height: 200px;
+    background-color: rgb(236, 236, 236);
+    align-items: center;
+}
+.log img{
+    width: 40px;
+}
+span{
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+}
+.mora{
+    display: flex;
+    margin-left: 200px;
+}
+.cont{
+    display: flex;
+    gap: 20px;
+    margin-left: 300px;
+    margin-bottom: 70px;
+}
+.cont img{
+    width: 20px;
+}

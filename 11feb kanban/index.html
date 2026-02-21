@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kanban</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="app">
+
+    <aside class="sidebar">
+      <div class="logo">
+        <div class="bars">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <h2>kanban</h2>
+      </div>
+
+      <p class="boards-count">ALL BOARDS (8)</p>
+
+      <nav class="boards">
+        <a class="board active" href="#">
+          <span class="icon"></span>
+          Platform Launch
+        </a>
+
+        <a class="board" href="#">
+          <span class="icon"></span>
+          Marketing Plan
+        </a>
+
+        <a class="board" href="#">
+          <span class="icon"></span>
+          Roadmap
+        </a>
+
+        <a class="board create" href="#">
+          <span class="icon"></span>
+          + Create New Board
+        </a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="theme-box">
+          <span class="sun">☀</span>
+
+          <label class="switch">
+            <input type="checkbox" id="themeToggle">
+            <span class="slider"></span>
+          </label>
+
+          <span class="moon">🌙</span>
+        </div>
+
+        <button class="hide-btn">👁 Hide Sidebar</button>
+      </div>
+    </aside>
+
+
+    <main class="main">
+
+      <header class="topbar">
+        <h1>Platform Launch</h1>
+
+        <div class="top-actions">
+          <button class="add-btn">+ Add New Task</button>
+          <button class="dots-btn">⋮</button>
+        </div>
+      </header>
+
+
+      <section class="board-area">
+
+        <div class="column">
+          <div class="column-title">
+            <span class="dot blue"></span>
+            <p>TODO (4)</p>
+          </div>
+
+          <div class="cards">
+            <div class="card">
+              <h3>Build UI for onboarding flow</h3>
+              <p>0 of 3 subtasks</p>
+            </div>
+
+            <div class="card">
+              <h3>Build UI for search</h3>
+              <p>0 of 1 subtasks</p>
+            </div>
+
+            <div class="card">
+              <h3>Build settings UI</h3>
+              <p>0 of 2 subtasks</p>
+            </div>
+
+            <div class="card">
+              <h3>QA and test all major user journeys</h3>
+              <p>0 of 2 subtasks</p>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="column">
+          <div class="column-title">
+            <span class="dot purple"></span>
+            <p>DOING (6)</p>
+          </div>
+
+          <div class="cards">
+            <div class="card">
+              <h3>Design settings and search pages</h3>
+              <p>1 of 3 subtasks</p>
+            </div>
+
+            <div class="card">
+              <h3>Add account management endpoints</h3>
+              <p>2 of 3 subtasks</p>
+            </div>
+
+            <div class="card">
+              <h3>Design onboarding flow</h3>
+              <p>1 of 3 subtasks</p>
+            </div>
+
+            <div class="card">
+              <h3>Add search endpoints</h3>
+              <p>1 of 2 subtasks</p>
+            </div>
+
+            <div class="card">
+              <h3>Add authentication endpoints</h3>
+              <p>1 of 2 subtasks</p>
+            </div>
+
+            <div class="card">
+              <h3>Research pricing points of various competitors and trial different business models</h3>
+              <p>1 of 3 subtasks</p>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="column">
+          <div class="column-title">
+            <span class="dot green"></span>
+            <p>DONE (7)</p>
+          </div>
+
+          <div class="cards">
+            <div class="card">
+              <h3>Conduct 5 wireframe tests</h3>
+              <p>1 of 1 subtasks</p>
+            </div>
+
+            <div class="card">
+              <h3>Create wireframe prototype</h3>
+              <p>1 of 1 subtasks</p>
+            </div>
+
+            <div class="card">
+              <h3>Review results of usability tests and iterate</h3>
+              <p>3 of 3 subtasks</p>
+            </div>
+
+            <div class="card">
+              <h3>Create paper prototypes and conduct 10 usability tests with potential customers</h3>
+              <p>2 of 2 subtasks</p>
+            </div>
+
+            <div class="card">
+              <h3>Market discovery</h3>
+              <p>1 of 1 subtasks</p>
+            </div>
+
+            <div class="card">
+              <h3>Competitor analysis</h3>
+              <p>2 of 2 subtasks</p>
+            </div>
+
+            <div class="card">
+              <h3>Research the market</h3>
+              <p>2 of 2 subtasks</p>
+            </div>
+
+            <div class="new-column">
+              + New Column
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+    </main>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

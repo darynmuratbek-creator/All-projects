@@ -1,0 +1,57 @@
+body{
+    background-color:rgb(251, 245, 238);
+}
+.container{
+    display: flex;
+    flex-direction:row;
+    justify-content: space-between;
+    border-bottom: 1px solid gray;
+    align-items: center;
+    font-size:smaller;
+    color: rgb(6, 70, 6);
+}
+.hea{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: medium;
+}
+.hom{
+    font-family: Arial, Helvetica, sans-serif;
+    border-bottom: 2px solid rgb(230, 178, 81);
+}
+.abt{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.rec{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.but1{
+    background-color: rgb(6, 70, 6);
+    color: white;
+    border-radius: 10px;
+    width: 130px;
+    height: 35px;
+}
+.box{
+    display: flex;
+    justify-content: center;
+    height: 20vh;
+    align-items: center;
+    font-family:Arial, Helvetica, sans-serif;
+    color: rgb(6, 70, 6);
+}
+.atp{
+    background-color: rgb(255, 220, 174);
+}
+.dis{
+    font-family:Arial, Helvetica, sans-serif;
+    color: rgb(6, 70, 6);
+    font-size: smaller;
+    width: 450px;
+    text-align: center;
+    margin-left: 500px;
+}
+.par{
+    display: flex;
+    height: 0vh;
+    align-items: center;
+}

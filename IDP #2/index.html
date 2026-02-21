@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Age Calculator</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .box {
+      background: #1c1c1c;
+      padding: 25px;
+      border-radius: 12px;
+      width: 320px;
+      text-align: center;
+      box-shadow: 0 0 10px rgba(255,255,255,0.1);
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      border: none;
+      outline: none;
+      margin: 15px 0;
+      font-size: 16px;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      background: #00ff99;
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+    button:hover {
+      background: #00cc77;
+    }
+
+    p {
+      margin-top: 15px;
+      font-size: 18px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="box">
+    <h2>Age Calculator</h2>
+
+    <input type="number" id="year" placeholder="Enter your birth year">
+
+    <button onclick="calcAge()">Calculate</button>
+
+    <p id="result"></p>
+  </div>
+
+  <script>
+    function calcAge() {
+      const year = document.getElementById("year").value;
+      const result = document.getElementById("result");
+      const currentYear = new Date().getFullYear();
+
+      if (year === "" || year < 1900 || year > currentYear) {
+        result.textContent = "❌ Please enter a valid year!";
+        result.style.color = "red";
+      } else {
+        const age = currentYear - year;
+        result.textContent = "✅ Your age is: " + age;
+        result.style.color = "#00ff99";
+      }
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,31 @@
+.abc {
+    border: 15px solid rgb(247, 43, 7);
+    padding: 15px;color: rgb(247, 27, 27);
+    margin: 60px;
+    background-color: rgb(178, 23, 6); 
+}
+.photo{
+    display: flex;
+    flex-direction: column; 
+
+}
+.box {
+  color: black;
+  width: 400px;
+  height: 130px;
+  border: 2px;
+  display: flex;               
+  justify-content: center;     
+  align-items: center;         
+  text-align: center;    
+  font-size: 40px;  
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;    
+      background: #f0f0f0;
+    }

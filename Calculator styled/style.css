@@ -1,0 +1,139 @@
+
+  body {
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+
+  .calculator {
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+  }
+
+  .display {
+    font-size: 2em;
+    text-align: right;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    min-width: 260px;
+  }
+
+  .buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 60px);
+    gap: 10px;
+  }
+
+  button {
+    padding: 15px;
+    font-size: 1.2em;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+  }
+.btn-number{
+    width: 65px;
+}
+  .btn-reset{
+    grid-column: span 2;
+  }
+  .btn-equal{
+    grid-column: span 2;
+  }
+
+  .theme-switch {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 10px;
+    gap: 10px;
+  }
+
+  .theme-switch button {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+  }
+
+  body.theme1 {
+    background-color: #3b3f5c;
+  }
+  .calculator.theme1 {
+    background-color: #2e3148;
+  }
+  .display.theme1 {
+    background-color: #1f2233;
+    color: white;
+  }
+  .btn-number.theme1 {
+    background-color: #e0e0e0;
+  }
+  .btn-operator.theme1 {
+    background-color: #f0f0f0;
+  }
+  .btn-del.theme1, .btn-reset.theme1 {
+    background-color: #7a83a1;
+    color: white;
+  }
+  .btn-equal.theme1 {
+    background-color: #ff4c4c;
+    color: white;
+  }
+
+  body.theme2 {
+    background-color: #f4f4f4;
+  }
+  .calculator.theme2 {
+    background-color: #d0d0d0;
+  }
+  .display.theme2 {
+    background-color: #ffffff;
+    color: #333;
+  }
+  .btn-number.theme2 {
+    background-color: #fff;
+    color: #333;
+  }
+  .btn-operator.theme2 {
+    background-color: #e3e3e3;
+  }
+  .btn-del.theme2, .btn-reset.theme2 {
+    background-color: #888;
+    color: white;
+  }
+  .btn-equal.theme2 {
+    background-color: #4caf50;
+    color: white;
+  }
+
+  body.theme3 {
+    background-color: #1b1b1b;
+  }
+  .calculator.theme3 {
+    background-color: #2c2c2c;
+  }
+  .display.theme3 {
+    background-color: #000;
+    color: #ff9800;
+  }
+  .btn-number.theme3 {
+    background-color: #333;
+    color: #fff;
+  }
+  .btn-operator.theme3 {
+    background-color: #555;
+    color: #fff;
+  }
+  .btn-del.theme3, .btn-reset.theme3 {
+    background-color: #ff5722;
+    color: white;
+  }
+  .btn-equal.theme3 {
+    background-color: #ff9800;
+    color: black;
+  }

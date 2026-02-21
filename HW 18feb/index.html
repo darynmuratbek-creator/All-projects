@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    Homework
+  </header>
+
+  <!-- TASK 1 -->
+  <section>
+    <h2>1) Dynamic Buttons Panel</h2>
+
+    <div class="btn-panel">
+      <button class="beige" data-color="beige">Beige</button>
+      <button class="pink" data-color="pink">Pink</button>
+      <button class="lightblue" data-color="lightblue">Light Blue</button>
+      <button class="lightyellow" data-color="lightyellow">Light Yellow</button>
+    </div>
+
+    <div class="color-box" id="colorBox">
+      Click a button 🎨
+    </div>
+  </section>
+
+  <!-- TASK 2 -->
+  <section>
+    <h2>2) Portfolio Navigation</h2>
+
+    <nav class="menu">
+      <button data-page="home" class="active">Home</button>
+      <button data-page="portfolio">Portfolio</button>
+      <button data-page="blog">Blog</button>
+      <button data-page="contact">Contact</button>
+    </nav>
+
+    <div class="page-content" id="pageContent">
+      Welcome to Home page 🏠
+    </div>
+  </section>
+
+  <!-- TASK 3 -->
+  <section>
+    <h2>3) Task Manager (ToDo)</h2>
+
+    <div class="todo-input">
+      <input type="text" id="taskInput" placeholder="Write a task...">
+      <button id="addTaskBtn">Add</button>
+    </div>
+
+    <ul class="todo-list" id="taskList"></ul>
+  </section>
+
+  <!-- TASK 4 -->
+  <section>
+    <h2>4) Rating Stars (1-5)</h2>
+
+    <div class="stars" id="stars">
+      <span class="star" data-rate="1">★</span>
+      <span class="star" data-rate="2">★</span>
+      <span class="star" data-rate="3">★</span>
+      <span class="star" data-rate="4">★</span>
+      <span class="star" data-rate="5">★</span>
+    </div>
+
+    <p class="rating-text" id="ratingText">Your rating: 0</p>
+  </section>
+
+  <!-- TASK 5 -->
+  <section>
+    <h2>5) Product Cards (Add to cart)</h2>
+
+    <div class="products" id="products">
+      <div class="card">
+        <h3>Phone</h3>
+        <p>Modern smartphone</p>
+        <button data-id="p1" data-name="Phone" class="add-btn">Add to cart</button>
+      </div>
+
+      <div class="card">
+        <h3>Laptop</h3>
+        <p>Powerful laptop</p>
+        <button data-id="p2" data-name="Laptop" class="add-btn">Add to cart</button>
+      </div>
+
+      <div class="card">
+        <h3>Headphones</h3>
+        <p>Wireless headphones</p>
+        <button data-id="p3" data-name="Headphones" class="add-btn">Add to cart</button>
+      </div>
+    </div>
+
+    <h3 class="cart-title">🛒 Cart:</h3>
+    <ul class="cart" id="cart"></ul>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

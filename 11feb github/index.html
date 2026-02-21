@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <header class="header">
+      <h1 class="logo">devfinder</h1>
+
+      <div class="theme-toggle" id="themeToggle">
+        <span id="themeText">LIGHT</span>
+        <img id="themeIcon" src="https://cdn-icons-png.flaticon.com/512/869/869869.png" alt="theme" />
+      </div>
+    </header>
+
+
+    <div class="search-box">
+      <div class="search-left">
+        <img class="search-icon" src="https://cdn-icons-png.flaticon.com/512/54/54481.png" alt="search" />
+        <input type="text" id="searchInput" placeholder="Search GitHub username..." />
+      </div>
+
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <div class="profile-card" id="profileCard">
+
+      <div class="profile-left">
+        <img id="avatar" src="https://avatars.githubusercontent.com/u/583231?v=4" alt="avatar" />
+      </div>
+
+      <div class="profile-right">
+
+        <div class="profile-top">
+          <div>
+            <h2 id="name">The Octocat</h2>
+            <p class="username" id="username">@octocat</p>
+          </div>
+
+          <p class="joined" id="joined">Joined 25 Jan 2011</p>
+        </div>
+
+        <p class="bio" id="bio">This profile has no bio</p>
+
+        <div class="stats">
+          <div>
+            <p>Repos</p>
+            <h3 id="repos">8</h3>
+          </div>
+          <div>
+            <p>Followers</p>
+            <h3 id="followers">3938</h3>
+          </div>
+          <div>
+            <p>Following</p>
+            <h3 id="following">9</h3>
+          </div>
+        </div>
+
+        <div class="info">
+          <div class="info-item">
+            <img src="https://cdn-icons-png.flaticon.com/512/684/684908.png" alt="location">
+            <span id="location">San Francisco</span>
+          </div>
+
+          <div class="info-item">
+            <img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="twitter">
+            <span id="twitter">Not Available</span>
+          </div>
+
+          <div class="info-item">
+            <img src="https://cdn-icons-png.flaticon.com/512/25/25284.png" alt="link">
+            <a id="blog" href="#" target="_blank">https://github.blog</a>
+          </div>
+
+          <div class="info-item">
+            <img src="https://cdn-icons-png.flaticon.com/512/733/733553.png" alt="company">
+            <span id="company">@github</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <p class="error" id="errorText"></p>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

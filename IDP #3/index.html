@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Password Checker</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .box {
+      width: 350px;
+      padding: 25px;
+      background: #1c1c1c;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 0 12px rgba(255,255,255,0.1);
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      margin: 15px 0;
+      border-radius: 8px;
+      border: none;
+      outline: none;
+      font-size: 16px;
+    }
+
+    p {
+      font-size: 18px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="box">
+    <h2>Password Strength Checker</h2>
+
+    <input type="text" id="password" placeholder="Enter your password">
+
+    <p id="result">Type password...</p>
+  </div>
+
+  <script>
+    const input = document.getElementById("password");
+    const result = document.getElementById("result");
+
+    input.addEventListener("input", () => {
+      const pass = input.value;
+
+      if (pass.length < 6) {
+        result.textContent = "❌ Weak Password";
+        result.style.color = "red";
+      } 
+      else if (pass.length <= 10) {
+        result.textContent = "⚠️ Medium Password";
+        result.style.color = "orange";
+      } 
+      else {
+        result.textContent = "✅ Strong Password";
+        result.style.color = "#00ff99";
+      }
+    });
+  </script>
+
+</body>
+</html>

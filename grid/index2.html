@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .main{
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-auto-rows: minmax(100px, auto);
+        grid-gap: 1em;
+    }
+    .box1{
+        padding:1em;
+        background-color: aquamarine;
+    }
+    .box2{
+        padding: 1em;
+        background-color: aquamarine;
+    }
+    .box3{
+        padding: 1em;
+        background-color: aquamarine
+    }
+    .box4{
+        padding: 1em;
+        background-color: bisque;
+    }
+    .box5{
+        padding: 1em;
+        background-color: bisque;
+    }
+    .box6{
+        padding: 1em;
+        background-color: aquamarine;
+    }
+    .included{
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        grid-gap: 1em;
+        grid-auto-rows: 50px;
+    }
+    .included  div{
+        background-color: bisque;
+    }
+</style>
+<body>
+    <div class="main">
+        <div class="box1">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Commodi, quasi!</div>
+        <div class="box2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae, aliquid.</div>
+        <div class="box5">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eaque, eum.</div>
+        <div class="included">
+            <div>Lorem, ipsum.</div>
+            <div>Lorem, ipsum.</div>
+            <div>Lorem, ipsum.</div>
+            <div>Lorem, ipsum.</div>
+        </div>
+        <div class="box4">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Architecto, dolorum?</div>
+        <div class="box1">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Incidunt, sed.</div>
+        <div class="box2">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptate, facere!</div>
+        <div class="box3">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Doloribus, quasi.</div>
+        <div class="box4">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sit, delectus!</div>
+        <div class="box6">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Laboriosam, laborum?</div>
+        <div class="box6">Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit, non?</div>
+    </div>
+</body>
+</html>

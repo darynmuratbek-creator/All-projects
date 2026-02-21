@@ -1,0 +1,5 @@
+a=int(input("your number:"))
+V=(a**3)
+S=(6*a**2)
+print("Volume = ", V)
+print("Surface area = ", S)

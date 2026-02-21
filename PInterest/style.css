@@ -1,0 +1,26 @@
+.side{
+    display: flex;
+    flex-direction: column;
+    width: 40px;
+    gap: 30px;
+    padding: 5px;
+}
+.pin{
+    width: 30px;
+    padding: 5px;
+}
+.mes{
+    width: 30px;
+    padding: 5px;
+}
+.opt{
+    display: flex;
+    flex-direction: column;
+    width: 40px;
+    padding: 5px;
+}
+.sidebar{
+    display: flex;
+    flex-direction: column;
+    gap: 450px;
+}

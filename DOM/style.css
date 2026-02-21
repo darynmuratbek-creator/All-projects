@@ -1,0 +1,93 @@
+body{
+    font-family: Arial, sans-serif;
+    padding: 40px;
+}
+#message{
+    margin-bottom: 16px;
+}
+#btn{
+    background-color:darkcyan;
+    padding: 10px;
+    color: white; 
+    border-radius: 20px;
+    cursor: pointer;
+}
+.hint{
+    margin-top: 16px;
+    color: #555;
+}
+#styleBtn{
+    background-color:darkcyan;
+    padding: 10px;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+}
+#colorBtn{
+    padding: 10px;
+    background-color:darkcyan;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+}
+#changeBtn{
+    background-color:darkcyan;
+    padding: 10px;
+    color: white;
+    cursor: pointer;
+    border-radius: 20px;
+}
+#toggleBtn{
+    background-color:darkcyan;
+    padding: 10px;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.hidden{
+    display: none;
+}
+.big{
+    font-size: 32px;
+}
+#sizeBtn{
+    background-color:darkcyan;
+    padding: 10px;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.dark{
+    background-color: #111;
+    color: white;
+}
+#themeBtn{
+    background-color:darkcyan;
+    padding: 10px;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.off{
+    background-color: rgb(64, 255, 0);
+    width: 100px;
+    padding: 10px;
+}
+#status{
+    background-color: rgb(255, 0, 0);
+    width: 110px;
+    padding: 10px;
+}
+/* .active { color: red;
+} */
+
+/* .active {
+background-color: black;
+color: white;
+} */
+
+.positive { color:green;
+}
+.negative { color:red;}
+.zero {
+color: black;}

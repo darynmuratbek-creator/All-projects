@@ -1,0 +1,32 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.main{
+    background-color: rgb(255, 116, 65);
+    width: 190px;
+    text-align: center;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bold;
+}
+.work{
+    font-size: 35px;
+}
+.hard{
+    font-size: 35px;
+
+}
+.and{
+    font-size: 25px;
+}
+.be{
+    font-size: 25px;
+}
+.to{
+    font-size: 25px;
+}
+.peop{
+    font-size: 25px;
+}

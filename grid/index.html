@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        padding: 0;
+        margin: 0;
+    }
+    .main{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-row-gap: 50px;
+        grid-column-gap: 20px;
+        grid-auto-rows: minmax(100px, auto);
+    }
+    .box{
+        padding: 5px;
+        background-color: tomato;
+    }
+    .box2{
+        padding: 5px;
+        background-color: yellow;
+    }
+    .box3{
+        padding: 5px;
+        background-color: cadetblue;
+    }
+    .box4{
+        padding: 5px;
+        background-color: burlywood;
+    }
+</style>
+<body>
+    <div class="main">
+        <div class="box">Lorem ipsum dolor sit amet consectetur adipisicing elit. A, voluptatum libero! Ullam sit libero odio, id nemo accusamus ducimus! At temporibus quia ipsam beatae animi corrupti cumque enim nisi. Sunt dolorem nesciunt ad possimus dignissimos et, laudantium consequuntur corporis impedit, qui ipsam at fuga voluptatum.</div>
+        <div class="box2">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Delectus est quaerat esse, beatae sint odit a corrupti debitis cumque fugit perferendis. Veritatis unde blanditiis dicta repellendus enim, impedit maiores voluptatem.</div>
+        <div class="box3">Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo, inventore a. Ut laudantium dolor minus nesciunt fugiat, sapiente cupiditate porro, voluptates, vel veniam delectus velit harum enim? Ipsa, rem nulla!</div>
+        <div class="box4">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa officiis quidem fuga dolore tempora ipsum?</div>
+    </div>
+</body>
+</html>

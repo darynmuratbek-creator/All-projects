@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+  <h1>Students</h1>
+  <div class="count" id="count"></div>
+
+  <div class="filters">
+    <input type="text" id="search" placeholder="Search by name">
+
+    <select id="cityFilter">
+      <option value="">All Cities</option>
+    </select>
+
+    <select id="universityFilter">
+      <option value="">All Universities</option>
+    </select>
+
+    <select id="courseFilter">
+      <option value="">All Courses</option>
+    </select>
+
+    <select id="ageFilter">
+      <option value="">All Ages</option>
+      <option value="18-20">18-20</option>
+      <option value="21-23">21-23</option>
+      <option value="24+">24+</option>
+    </select>
+
+    <select id="sort">
+      <option value="">Sort</option>
+      <option value="name">Name</option>
+      <option value="age">Age</option>
+      <option value="city">City</option>
+    </select>
+  </div>
+
+  <div class="cards" id="cards"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

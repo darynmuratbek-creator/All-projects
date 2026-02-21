@@ -1,0 +1,131 @@
+.req{
+    border: none;
+    background-color: black;
+    color: white;
+    height: 40px;
+    width: 110px;
+    cursor: pointer;
+}
+.add{
+    background-color: rgb(255, 216, 20);
+    border: none;
+    width: 150px;
+    height: 36px;
+    border-radius: 75px;
+    cursor: pointer;
+}
+.sig{
+    background-color: rgb(46, 164, 79);
+    border: none;
+    color: white;
+    height: 36px;
+    width: 80px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.get{
+    background-color: rgb(121, 82, 179);
+    border: none;
+    color: white;
+    width: 100px;
+    height: 36px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.dow{
+    background-color: white;
+    border: 1px solid gray;
+    color: gray;
+    width: 100px;
+    height: 36px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.app{
+    background-color: rgb(10, 102, 194);
+    border: none;
+    color: white;
+    width: 200px;
+    height: 35px;
+    border-radius: 100px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.sav{
+    background-color: white;
+    border: 1px solid rgb(10, 102, 194);
+    color: rgb(10, 102, 194);
+    width: 80px;
+    height: 35px;
+    border-radius: 40px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 15px;
+}
+.btns{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.add:hover{
+    height: 70px;
+    width: 180px;
+    transition: 1s;
+}
+.add:active{
+    width: 150px;
+    height: 50px;
+    transition: 1s;
+}
+.sig:hover{
+    padding: 50px;
+    transition: padding 1s;
+}
+.sig:active{
+    opacity: 0.3;
+    transition: opacity 1s;
+}
+
+.req:hover{
+    opacity: 0.7;
+    transition: opacity 1s;
+}
+.req:active{
+    opacity: 0.3;
+    transition: opacity 1s;
+}
+.get:hover{
+    opacity: 0.7;
+    transition: opacity 1s;
+}
+.get:active{
+    opacity: 0.3;
+    transition: opacity 1s;
+}
+.dow:hover{
+    opacity: 0.7;
+    transition: opacity 1s;
+}
+.dow:active{
+    opacity: 0.3;
+    transition: opacity 1s;
+}
+.app:hover{
+    opacity: 0.7;
+    transition: opacity 1s;
+}
+.app:active{
+    opacity: 0.3;
+    transition: opacity 1s;
+}
+.sav:hover{
+    opacity: 0.7;
+    transition: opacity 1s;
+}
+.sav:active{
+    opacity: 0.3;
+    transition: opacity 1s;
+}

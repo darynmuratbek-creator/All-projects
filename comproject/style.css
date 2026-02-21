@@ -1,0 +1,154 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f5f6fa;
+  padding: 40px;
+}
+
+.comments {
+  max-width: 750px;
+  margin: auto;
+}
+
+.comment {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.reply-box {
+  margin-left: 50px;
+  border-left: 2px solid #e0e0e0;
+  padding-left: 30px;
+}
+
+.votes {
+  background: #f0f1f7;
+  width: 45px;
+  border-radius: 10px;
+  padding: 10px;
+  text-align: center;
+}
+
+.text{
+    color: rgb(107, 107, 107);
+}
+.votes button {
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  color: #7d7fc9;
+}
+
+.count {
+  color: #4347b2;
+  font-weight: bold;
+  display: block;
+  margin: 6px 0;
+}
+
+.content {
+  flex: 1;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.header img {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+
+.name {
+  font-weight: bold;
+}
+
+.you {
+  color: #5357b6;
+}
+
+.badge {
+  background: #5357b6;
+  color: white;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.time {
+  color: gray;
+  font-size: 14px;
+}
+
+.reply {
+  margin-left: auto;
+  background: none;
+  border: none;
+  color: #5357b6;
+  cursor: pointer;
+}
+
+.actions {
+  margin-left: auto;
+}
+
+.actions button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+.delete {
+  color: red;
+}
+
+.edit {
+  color: #5357b6;
+}
+
+.tag {
+  color: #5357b6;
+  font-weight: bold;
+}
+
+.add-comment {
+  display: flex;
+  gap: 15px;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.add-comment img {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+
+textarea {
+  flex: 1;
+  resize: none;
+  padding: 10px;
+}
+
+.add-comment button {
+  background: #5357b6;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}

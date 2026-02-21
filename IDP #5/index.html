@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Random Quote Generator</title>
+
+  <style>
+    body {
+      background: #111;
+      color: white;
+      font-family: Arial, sans-serif;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .box {
+      width: 400px;
+      padding: 25px;
+      background: #1c1c1c;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 0 12px rgba(255,255,255,0.1);
+    }
+
+    h2 {
+      margin-bottom: 20px;
+    }
+
+    #quote {
+      font-size: 18px;
+      margin: 20px 0;
+      line-height: 1.5;
+      color: #00ff99;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      border: none;
+      border-radius: 8px;
+      background: #00ff99;
+      font-weight: bold;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background: #00cc77;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="box">
+    <h2>Random Quote Generator</h2>
+
+    <p id="quote">Click the button to get a quote!</p>
+
+    <button onclick="generateQuote()">New Quote</button>
+  </div>
+
+  <script>
+    const quotes = [
+      "Success is not final, failure is not fatal: it is the courage to continue that counts.",
+      "Don’t watch the clock; do what it does. Keep going.",
+      "The future depends on what you do today.",
+      "Dream big and dare to fail.",
+      "Hard work beats talent when talent doesn’t work hard.",
+      "Your time is limited, so don’t waste it living someone else’s life.",
+      "Discipline is the bridge between goals and accomplishment."
+    ];
+
+    function generateQuote() {
+      const randomIndex = Math.floor(Math.random() * quotes.length);
+      document.getElementById("quote").textContent = quotes[randomIndex];
+    }
+  </script>
+
+</body>
+</html>

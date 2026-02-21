@@ -1,0 +1,158 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+.opt{
+    color: rgb(125, 125, 125);
+}
+.active{
+    color: black;
+    border-bottom: 2px solid orange;
+}
+.avat{
+    width: 50px;
+    border: 2px solid orange;
+    border-radius: 50%;
+}
+.cart{
+    width: 25px;
+}
+.fullnav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    cursor: pointer;
+}
+.navbar2{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+.main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 85vh;
+    gap: 20px;
+}
+.sneak1{
+    width: 450px;
+    border-radius: 15px;
+}
+.sneak2{
+    border-radius: 7px;
+    width: 85px;
+}
+.act{
+    border: 2px solid rgb(255, 157, 0);
+    opacity: 0.4;
+}
+.bottom-main{
+    display: flex;
+    gap: 35px;
+}
+.full{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 200px;
+}
+.text{
+    display: flex;
+    flex-direction: column;
+}
+.space{
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: gray;
+    font-weight: bold;
+    padding-bottom: 20px;
+}
+.comp h1{
+    font-size: 50px;
+    width: 300px;
+    padding-bottom: 30px;
+}
+.desc{
+    width: 450px;
+    font-size: 17px;
+    color: gray;
+    line-height: 25px;
+    padding-bottom: 30px;
+}
+.price{
+    font-size: 35px;
+    font-weight: bold;
+}
+.disc{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding-bottom: 15px;
+}
+.discount{
+    background-color: black;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    border-radius: 5px;
+}
+.line{
+    text-decoration: line-through;
+    text-decoration-color: gray ;
+    color: gray;
+    font-size: 17px;
+    padding-bottom: 30px;
+}
+.counter button {
+    font-size: 25px;
+    cursor: pointer;
+    background: none;
+    border: none;
+    color: orange;
+    padding: 10px;
+    font-weight: bold;
+}
+.counter{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(230, 241, 250);
+    gap: 40px;
+    width: 170px;
+    border-radius: 5px;
+}
+.counter p{
+    font-size: 20px;
+    font-weight: bold;
+}
+.add{
+    border: none;
+    background-color: rgb(255, 191, 72);
+    font-weight: bold;
+    width: 300px;
+    height: 50px;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+}
+.btns{
+    display: flex;
+    gap: 20px;
+}

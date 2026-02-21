@@ -1,0 +1,160 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5efe4; 
+  background-image: url(pngtree-white-plaid-fabric-image_553287.jpg);
+}
+.tec{
+  font-size: 16px;
+  color: #02263c;
+  font-weight: bold;
+  margin-left: 250px;
+}
+.container{
+  display: flex;
+  justify-content: space-around;
+  margin-right: 100px;
+}
+.text {
+    margin-left: 100px;
+    width: 500px;
+}
+.text h1 {
+  font-size: 70px;
+  color: #02263c;
+}
+
+.text p {
+  font-size: 16px;
+  color: #02263c;
+}
+button{
+    width: 300px;
+    height: 60px;
+    border-radius: 10px;
+    border-color: #02263c;
+    color: #02263c;
+    background-color:rgb(246, 227, 204);
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+img {
+  width: 400px;
+  border-radius: 10px;
+}
+.container_2 {
+  display: flex;
+  flex-direction: row-reverse;   
+  align-items: center;
+  justify-content: space-around; 
+  padding: 40px;
+}
+.lis{
+    width: 350px;
+}
+.text h2 {
+  font-size: 55px;
+  color: #02263c;
+}
+.image_2{
+    margin-left: 100px;
+}
+.container_3 {
+  display: flex;
+  flex-direction: row;         
+  align-items: center;        
+  justify-content: space-around; 
+  padding: 40px;
+}
+
+.hero {
+  background: #f3f3f3;
+  padding: 40px 20px;
+  text-align: center;
+}
+.hero h1 {
+  margin-bottom: 30px;
+}
+.steps {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+.step {
+  width: 150px;
+}
+.step span {
+  border: 2px solid #444;
+  border-radius: 4px;
+  padding: 5px 10px;
+  margin-bottom: 10px;
+}
+
+.pricing {
+  padding: 50px 20px;
+}
+.pricing h2 {
+  margin-bottom: 30px;
+  text-align: center;
+}
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 20px;
+  width: 250px;
+  background: #fff;
+}
+.card ul {
+  list-style: none;
+}
+.card li {
+  margin: 8px;
+}
+button {
+  width: 250px;
+  margin-top: 15px;
+  padding: 10px 15px;
+  background: #ffe9c5;
+  border: 1px solid black;
+  font-weight: bold;
+}
+
+.def {
+  padding: 40px 20px;
+  background: #fff;
+  text-align: center;
+}
+.ths{
+  width: 400px;
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: bold;
+  margin-left: 500px;
+}
+.otz{
+  background: #0a1a1f;
+  color: #fff;
+  padding: 50px 20px;
+  text-align: center;
+}
+.otz button {
+  background-color:#0a1a1f;
+  color: white;
+  border: 1px solid white;
+  padding: 12px 20px;
+  margin: 20px;
+  font-weight: bold;
+}
+.members {
+  margin: 10px;
+}
+.copy {
+  margin-top: 20px;
+  font-size: 12px;
+  color: #aaa;
+}

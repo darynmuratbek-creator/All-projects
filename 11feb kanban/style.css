@@ -1,0 +1,365 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: rgb(32, 33, 44);
+  color: white;
+  overflow-x: hidden;
+}
+
+.app {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar{
+    width: 280px;
+    background: rgb(43, 44, 55);
+    padding: 25px 20px;
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.bars {
+  display: flex;
+  gap: 4px;
+}
+
+.bars span {
+  width: 6px;
+  height: 18px;
+  border-radius: 3px;
+  background: rgb(99, 95, 199);
+}
+
+.logo h2 {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.boards-count {
+  font-size: 12px;
+  color: rgb(130, 143, 163);
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.boards {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.board {
+  padding: 12px 15px;
+  border-radius: 25px;
+  text-decoration: none;
+  color: rgb(130, 143, 163);
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: 0.3s;
+}
+
+.board .icon {
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  border: 2px solid rgb(130, 143, 163);
+}
+
+.board:hover {
+  background: rgba(99, 95, 199, 0.2);
+  color: white;
+}
+
+.board.active {
+  background: rgb(99, 95, 199);
+  color: white;
+}
+
+.board.active .icon {
+  border-color: white;
+}
+
+.board.create {
+  color: rgb(99, 95, 199);
+}
+
+.sidebar-bottom {
+  margin-top: auto;
+}
+
+.theme-box {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 15px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.hide-btn {
+  background: none;
+  border: none;
+  color: rgb(130, 143, 163);
+  cursor: pointer;
+  font-size: 14px;
+  text-align: left;
+}
+
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 50px;
+  height: 24px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgb(99, 95, 199);
+  transition: 0.3s;
+  border-radius: 30px;
+}
+
+.slider::before {
+  position: absolute;
+  content: "";
+  height: 18px;
+  width: 18px;
+  left: 4px;
+  bottom: 3px;
+  background-color: white;
+  transition: 0.3s;
+  border-radius: 50%;
+}
+
+input:checked + .slider::before {
+  transform: translateX(24px);
+}
+
+
+.main {
+  flex: 1;
+  background: rgb(32, 33, 44);
+  padding: 25px;
+  overflow-y: auto;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.topbar h1 {
+  font-size: 22px;
+}
+
+.top-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.add-btn {
+  background: rgb(99, 95, 199);
+  border: none;
+  padding: 12px 18px;
+  border-radius: 25px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.add-btn:hover {
+  opacity: 0.85;
+}
+
+.dots-btn {
+  background: none;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+  color: rgb(130, 143, 163);
+}
+
+.board-area {
+  display: flex;
+  gap: 25px;
+}
+
+.column {
+  width: 320px;
+  flex-shrink: 0;
+}
+
+.column-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.column-title p {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: rgb(130, 143, 163);
+  font-weight: 600;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.dot.blue {
+  background: rgb(73, 196, 229);
+}
+
+.dot.purple {
+  background: rgb(132, 113, 242);
+}
+
+.dot.green {
+  background: rgb(103, 226, 174);
+}
+
+.cards {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.card {
+  background: rgb(43, 44, 55);
+  border-radius: 10px;
+  padding: 18px;
+  cursor: pointer;
+  box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.15);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.card h3 {
+  font-size: 14px;
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+
+.card p {
+  font-size: 12px;
+  color: rgb(130, 143, 163);
+  font-weight: 600;
+}
+
+.new-column {
+  margin-top: 10px;
+  height: 500px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.03);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: rgb(130, 143, 163);
+  font-size: 20px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* Light mode */
+
+
+body.light {
+  background: rgb(244, 247, 253);
+  color: rgb(17, 24, 39);
+}
+
+body.light .sidebar {
+  background: rgb(255, 255, 255);
+  border-right: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+body.light .boards-count {
+  color: rgb(107, 114, 128);
+}
+
+body.light .board {
+  color: rgb(107, 114, 128);
+}
+
+body.light .board .icon {
+  border: 2px solid rgb(107, 114, 128);
+}
+
+body.light .board:hover {
+  color: rgb(17, 24, 39);
+}
+
+body.light .theme-box {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+body.light .hide-btn {
+  color: rgb(107, 114, 128);
+}
+
+body.light .main {
+  background: rgb(244, 247, 253);
+}
+
+body.light .dots-btn {
+  color: rgb(107, 114, 128);
+}
+
+body.light .column-title p {
+  color: rgb(107, 114, 128);
+}
+
+body.light .card {
+  background: rgb(255, 255, 255);
+  box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+body.light .card p {
+  color: rgb(107, 114, 128);
+}
+
+body.light .new-column {
+  background: rgba(0, 0, 0, 0.04);
+  color: rgb(107, 114, 128);
+}

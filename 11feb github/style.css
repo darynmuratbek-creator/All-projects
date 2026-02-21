@@ -1,0 +1,238 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Space Mono", monospace;
+}
+
+body {
+  background: rgb(20, 29, 47);
+  color: rgb(255, 255, 255);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 750px;
+}
+
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.theme-toggle {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  font-size: 14px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  color: rgb(154, 164, 178);
+}
+
+.theme-toggle img {
+  width: 20px;
+  height: 20px;
+}
+
+
+.search-box {
+  background: rgb(30, 42, 71);
+  border-radius: 15px;
+  padding: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.search-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex: 1;
+}
+
+.search-icon {
+  width: 22px;
+  height: 22px;
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 16px;
+  color: rgb(255, 255, 255);
+  width: 100%;
+}
+
+.search-box input::placeholder {
+  color: rgb(154, 164, 178);
+}
+
+.search-box button {
+  background: rgb(0, 121, 255);
+  border: none;
+  color: white;
+  padding: 14px 24px;
+  border-radius: 12px;
+  font-size: 15px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: 0.2s;
+}
+
+.search-box button:hover {
+  background: rgb(0, 100, 214);
+}
+
+
+.profile-card {
+  background: rgb(30, 42, 71);
+  border-radius: 15px;
+  padding: 35px;
+  display: flex;
+  gap: 30px;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.profile-left img {
+  width: 115px;
+  height: 115px;
+  border-radius: 50%;
+}
+
+.profile-right {
+  flex: 1;
+}
+
+.profile-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.profile-top h2 {
+  font-size: 24px;
+}
+
+.username {
+  color: rgb(0, 121, 255);
+  margin-top: 5px;
+}
+
+.joined {
+  font-size: 13px;
+  color: rgb(154, 164, 178);
+}
+
+.bio {
+  margin-top: 18px;
+  color: rgb(154, 164, 178);
+  font-size: 14px;
+}
+
+
+.stats {
+  margin-top: 25px;
+  background: rgb(20, 29, 47);
+  padding: 18px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.stats p {
+  font-size: 13px;
+  color: rgb(154, 164, 178);
+}
+
+.stats h3 {
+  margin-top: 6px;
+  font-size: 22px;
+}
+
+
+.info {
+  margin-top: 25px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: rgb(154, 164, 178);
+  font-size: 14px;
+}
+
+.info-item img {
+  width: 18px;
+  height: 18px;
+}
+
+.info-item a {
+  color: rgb(154, 164, 178);
+  text-decoration: none;
+}
+
+.info-item a:hover {
+  text-decoration: underline;
+}
+
+/* LIGHT MODE */
+body.light {
+  background: rgb(246, 248, 255);
+  color: rgb(43, 52, 66);
+}
+
+body.light .theme-toggle {
+  color: rgb(75, 106, 155);
+}
+
+body.light .search-box {
+  background: rgb(254, 254, 254);
+}
+
+body.light .search-box input {
+  color: rgb(43, 52, 66);
+}
+
+body.light .search-box input::placeholder {
+  color: rgb(75, 106, 155);
+}
+
+body.light .profile-card {
+  background: rgb(254, 254, 254);
+}
+
+body.light .joined,
+body.light .bio,
+body.light .info-item,
+body.light .info-item a,
+body.light .stats p {
+  color: rgb(75, 106, 155);
+}
+
+body.light .stats {
+  background: rgb(246, 248, 255);
+}

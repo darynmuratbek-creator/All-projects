@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMI Calculator</title>
+
+  <style>
+    body {
+      background: #111;
+      color: white;
+      font-family: Arial, sans-serif;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .box {
+      width: 350px;
+      background: #1c1c1c;
+      padding: 25px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 0 12px rgba(255,255,255,0.1);
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      border: none;
+      outline: none;
+      margin: 10px 0;
+      font-size: 16px;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      background: #00ff99;
+      font-size: 16px;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+
+    button:hover {
+      background: #00cc77;
+    }
+
+    p {
+      margin-top: 15px;
+      font-size: 18px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="box">
+    <h2>BMI Calculator</h2>
+
+    <input type="number" id="height" placeholder="Enter height (cm)">
+    <input type="number" id="weight" placeholder="Enter weight (kg)">
+
+    <button onclick="calculateBMI()">Calculate BMI</button>
+
+    <p id="result">Result: ...</p>
+  </div>
+
+  <script>
+    function calculateBMI() {
+      const height = document.getElementById("height").value;
+      const weight = document.getElementById("weight").value;
+      const result = document.getElementById("result");
+
+      if (height === "" || weight === "" || height <= 0 || weight <= 0) {
+        result.textContent = "❌ Please enter valid numbers!";
+        result.style.color = "red";
+        return;
+      }
+
+      const heightMeter = height / 100;
+      const bmi = weight / (heightMeter * heightMeter);
+
+      result.textContent = "✅ Your BMI is: " + bmi.toFixed(2);
+      result.style.color = "#00ff99";
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,77 @@
+body {
+  display: flex;
+  background: #0f1620;
+  color: #fff;
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.side img{
+    width: 90px;
+    height: 950px;
+    padding: 10px;
+    margin-top: 50px;
+    border-radius: 20px;
+}
+
+.abc {
+  flex: 1;
+  padding: 30px;
+}
+
+.sea {
+  margin-bottom: 30px;
+}
+
+.sea input {
+  width: 90%;
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: none;
+  background: #1d2634;
+  color: #fff;
+  font-size: 16px;
+}
+
+.box h2 {
+  margin-bottom: 15px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  border-radius: 15px;
+  cursor: pointer;
+  transition: 0.2s;
+  width: 300px;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  height: 150px;
+}
+
+.info {
+  padding: 10px;
+}
+
+.info p {
+  font-size: 12px;
+  color: #9ca3af;
+  margin-bottom: 5px;
+}
+
+.info h3 {
+  font-size: 16px;
+  font-weight: 500;
+}
